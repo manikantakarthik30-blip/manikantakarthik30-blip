@@ -30,6 +30,7 @@ All public project repositories are indexed below. This list refreshes automatic
 - [ai-printos](https://github.com/manikantakarthik30-blip/ai-printos)
 - [fake-job-detector](https://github.com/manikantakarthik30-blip/fake-job-detector)
 - [job-grief-counselor](https://github.com/manikantakarthik30-blip/job-grief-counselor)
+- [my-portfolio](https://github.com/manikantakarthik30-blip/my-portfolio)
 - [nishiratrade](https://github.com/manikantakarthik30-blip/nishiratrade)
 - [python-for-data-science](https://github.com/manikantakarthik30-blip/python-for-data-science)
 - [smart-canal-intelligence-system](https://github.com/manikantakarthik30-blip/smart-canal-intelligence-system)
